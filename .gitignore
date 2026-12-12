@@ -1,0 +1,7 @@
+# File khoá tạm của SolidWorks/Office
+~$*
+*.tmp
+# Cấu hình cục bộ của Claude
+.claude/
+# Tên file bị Windows cấm (file rác)
+nul.*
